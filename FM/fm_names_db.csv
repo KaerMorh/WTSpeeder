@@ -475,6 +475,7 @@ f_16aj;f_16aj;fighter;F-16AJ Fighting Falcon
 f_16am_block_15_mlu_belgium;f_16am_block_15_mlu_belgium;fighter;F-16AM Block 15 MLU Fighting Falcon (Belgium)
 f_16am_block_20_mlu_netherlands;f_16a_block_20_mlu;fighter;
 f_16am_block_20_mlu_norway;f_16a_block_20_mlu;fighter;
+f_16bm_indonesia;f_16bm_indonesia;fighter;
 f_16c_block_40_barak_2;f_16c_block_40_barak_2;fighter;F-16C Block 40 Barak II
 f_16c_block_50;f_16c_block_50;fighter;F-16C Block 50 Fighting Falcon
 f_16c_block_50_missile_test;f_16c_block_50;fighter;F-16C Block 50 Fighting Falcon (Missile Test)
@@ -489,9 +490,18 @@ f_222_2;f_222_2;bomber;F.222.2
 f_2a;f_2a;fighter;F-2A
 f_2a_adtw;f_2a_adtw;fighter;F-2A ADTW
 f_2a_killstreak;f_2a;fighter;
+f_35a;f_35a;fighter;
+f_35a_finland;f_35a;fighter;
+f_35a_germany;f_35a;fighter;
+f_35a_italy;f_35a;fighter;
+f_35a_japan;f_35a;fighter;
+f_35a_netherlands;f_35a;fighter;
+f_35a_raaf;f_35a;fighter;
+f_35i_adir;f_35a;fighter;
 f_47n_25_re_china;f_47n_25_re_china;fighter;F-47N-25-RE Thunderbolt (China)
 f_4e_aup_greece;f-4f_kws_lv;fighter;
 f_4e_event;f-4e;fighter;F-4E Phantom II
+f_4f_kws_lv_wtd61;f-4f_kws_lv;fighter;
 f_6c_pakistan;f_6c_pakistan;fighter;
 f_86em_greece;f-86e;fighter;
 fa_18a;fa_18a;fighter;F/A-18A Hornet
@@ -765,9 +775,11 @@ j_10c;j_10c;fighter;
 j_11;j_11;fighter;J-11
 j_11a;j_11a;fighter;J-11A
 j_11b;j_11b;fighter;J-11B
+j_15;j_15;fighter;
 j_15t;j_15t;fighter;
 j_16;j_16;fighter;
 j_22m1a;iar_93b;fighter;
+j_35;j_35;fighter;
 j_7_mk2;j_7_mk2;fighter;J-7II
 j_7d;j_7d;fighter;J-7D
 j_7e;j_7e;fighter;J-7E
@@ -1072,7 +1084,9 @@ mig_29_9_12_sniper;mig_29_9_12_germany;fighter;MiG-29 Sniper
 mig_29_9_12b_hungary;mig_29_9_12_germany;fighter;MiG-29 (9-12B) (Hungary)
 mig_29_9_12g;mig_29_9_12g;fighter;MiG-29 (9-12G) (Germany)
 mig_29_9_13;mig_29_9_13;fighter;MiG-29 (9-13)
+mig_29k_india;mig_29kr_9_41r;fighter;
 mig_29kr_9_41r;mig_29kr_9_41r;fighter;
+mig_29m2_egypt;mig_29m2;fighter;
 mig_29m_9_15;mig_29m_9_15;fighter;
 mig_29n;mig_29_9_12g;fighter;
 mig_29smt_9_19;mig_29smt_9_19;fighter;MiG-29SMT (9-19)
@@ -1089,6 +1103,7 @@ mirage_2000_5eg_mk2_greece;mirage_2000_5f;fighter;
 mirage_2000_5ei;mirage_2000_5ei;fighter;Mirage 2000-5Ei (China)
 mirage_2000_5f;mirage_2000_5f;fighter;Mirage 2000-5F
 mirage_2000_5f_missile_test;mirage_2000_5f;fighter;Mirage 2000-5F (Missile Test)
+mirage_2000_9ead_uae;mirage_2000_5f;fighter;
 mirage_2000c_s4;mirage_2000c_s5;fighter;Mirage 2000C-S4
 mirage_2000c_s5;mirage_2000c_s5;fighter;Mirage 2000C-S5
 mirage_2000d_r1;mirage_2000d_r1;fighter;Mirage 2000D-R1
@@ -1233,6 +1248,7 @@ p1y1_mod11_china;p1y1_mod11;bomber;"P1Y1 mod. 11 ""Ginga"" (China)"
 p_108a_serie2;p_108a_serie2;strike;P.108A serie 2
 p_108b_serie1;p_108b_serie1;bomber;P.108B serie 1
 p_108b_serie2;p_108b_serie2;bomber;P.108B serie 2
+p_35a;p_35a;fighter;
 pandora_mk_1;boston_mk_1;bomber;
 pb4y-2;pb4y-2;bomber;PB4Y-2 Privateer
 pb4y-2_china;pb4y-2_china;bomber;PB4Y-2 Privateer (China)
@@ -1278,6 +1294,7 @@ quing_6;quing_6;bomber;
 r2y2_kai;r2y2_kai;fighter;R2Y2 Keiun-Kai V3
 r2y2_v1;r2y2_v1;fighter;R2Y2 Keiun-Kai V1
 r2y2_v2;r2y2_v2;fighter;R2Y2 Keiun-Kai V2
+r_38_belgium;r_38_belgium;fighter;
 rafale_c_f3;rafale_c_f3;fighter;Rafale C F3-R
 rafale_eg_greece;rafale_c_f3;fighter;
 rafale_m_f3r;rafale_m_f3r;fighter;
@@ -1471,6 +1488,7 @@ su_22m3;su_22m3;fighter;Su-22M3
 su_22m3_hungary;su_22m3;fighter;Su-22M3 (Hungary)
 su_22m4;su_22m4;fighter;Su-22M4 (Germany)
 su_22m4_de_wtd61;su_22m4;fighter;Su-22M4 WTD61 (Germany)
+su_22m4_iriaf;su_22m4;fighter;
 su_22um3k;su_22um3k;fighter;Su-22UM3K (Germany)
 su_24m;su_24m;fighter;Su-24M
 su_24m_china_killstreak;su_24m;fighter;
@@ -1490,6 +1508,7 @@ su_30sm;su_30sm;fighter;Su-30SM
 su_30sm2;su_30sm2;fighter;
 su_33;su_33;fighter;Su-33
 su_34;su_34;fighter;Su-34
+su_35s;su_35s;fighter;
 su_6_single;su_6_single;strike;Su-6
 sunderland_mk3a;sunderland_mk3a;bomber;Sunderland Mk IIIa
 sunderland_mk5;sunderland_mk5;bomber;Sunderland Mk V

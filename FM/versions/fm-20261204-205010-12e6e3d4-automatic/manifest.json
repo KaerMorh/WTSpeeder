@@ -1,0 +1,20 @@
+{
+  "id": "fm-20261204-205010-12e6e3d4-automatic",
+  "published_at": "2026-12-04T20:50:10Z",
+  "kind": "automatic",
+  "notes": "新增 8 个机型；更新 19 个机型的飞行限制；新增 19 条名称映射。涉及：f_16bm_indonesia、f_35a、j_15、j_35、mig_29m2、p_35a、r_38_belgium、su_35s、f_47n_25_re_china、j9_early、mb_152c1、p-36a 等 46 项",
+  "schema_version": 1,
+  "source_commit": "12e6e3d4acbb5c4218aeb4c37e52a177e99b123f",
+  "files": {
+    "fm_data_db.csv": {
+      "url": "https://raw.githubusercontent.com/KaerMorh/WTSpeeder/main/FM/versions/fm-20261204-205010-12e6e3d4-automatic/fm_data_db.csv",
+      "sha256": "1d61c5e13c605030077d818f81055a46fb03e6f9dbec0e121ea48073636a0e9b",
+      "size": 172559
+    },
+    "fm_names_db.csv": {
+      "url": "https://raw.githubusercontent.com/KaerMorh/WTSpeeder/main/FM/versions/fm-20261204-205010-12e6e3d4-automatic/fm_names_db.csv",
+      "sha256": "1f692137f1d16653f0c8314d27f1fb60ad854b0e7665678e0c99054b1337fcec",
+      "size": 75404
+    }
+  }
+}
