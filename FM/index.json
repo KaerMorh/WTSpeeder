@@ -3,6 +3,26 @@
   "stable_id": "fm-20260918-054634-manual",
   "versions": [
     {
+      "id": "fm-20261208-015920-2b19643c-automatic",
+      "published_at": "2026-12-08T01:59:20Z",
+      "kind": "automatic",
+      "notes": "更新 2 个机型的飞行限制。涉及：j_35、r_38_belgium",
+      "schema_version": 1,
+      "source_commit": "2b19643c3572446d89abbe082a50a46794672cbb",
+      "files": {
+        "fm_data_db.csv": {
+          "url": "https://raw.githubusercontent.com/KaerMorh/WTSpeeder/main/FM/versions/fm-20261208-015920-2b19643c-automatic/fm_data_db.csv",
+          "sha256": "588b8223c0f3d9f1d74009689d52017582f3f6aadb80ce7d0c2e7fe67f24be13",
+          "size": 172562
+        },
+        "fm_names_db.csv": {
+          "url": "https://raw.githubusercontent.com/KaerMorh/WTSpeeder/main/FM/versions/fm-20261208-015920-2b19643c-automatic/fm_names_db.csv",
+          "sha256": "1f692137f1d16653f0c8314d27f1fb60ad854b0e7665678e0c99054b1337fcec",
+          "size": 75404
+        }
+      }
+    },
+    {
       "id": "fm-20261204-205010-12e6e3d4-automatic",
       "published_at": "2026-12-04T20:50:10Z",
       "kind": "automatic",
