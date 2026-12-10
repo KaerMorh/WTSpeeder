@@ -3,6 +3,26 @@
   "stable_id": "fm-20260918-054634-manual",
   "versions": [
     {
+      "id": "fm-20261210-224156-a2a85fba-automatic",
+      "published_at": "2026-12-10T22:41:56Z",
+      "kind": "automatic",
+      "notes": "更新 1 个机型的飞行限制。涉及：f_35a",
+      "schema_version": 1,
+      "source_commit": "a2a85fba1af5a8e87add679b812b76c53346c6db",
+      "files": {
+        "fm_data_db.csv": {
+          "url": "https://raw.githubusercontent.com/KaerMorh/WTSpeeder/main/FM/versions/fm-20261210-224156-a2a85fba-automatic/fm_data_db.csv",
+          "sha256": "858735ac11c986d85b470cdf816ca5f90aa5b6834be05c0efcdb9e498cfd585c",
+          "size": 172562
+        },
+        "fm_names_db.csv": {
+          "url": "https://raw.githubusercontent.com/KaerMorh/WTSpeeder/main/FM/versions/fm-20261210-224156-a2a85fba-automatic/fm_names_db.csv",
+          "sha256": "1f692137f1d16653f0c8314d27f1fb60ad854b0e7665678e0c99054b1337fcec",
+          "size": 75404
+        }
+      }
+    },
+    {
       "id": "fm-20261208-015920-2b19643c-automatic",
       "published_at": "2026-12-08T01:59:20Z",
       "kind": "automatic",
