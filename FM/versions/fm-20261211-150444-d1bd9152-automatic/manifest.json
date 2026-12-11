@@ -1,0 +1,20 @@
+{
+  "id": "fm-20261211-150444-d1bd9152-automatic",
+  "published_at": "2026-12-11T15:04:44Z",
+  "kind": "automatic",
+  "notes": "更新 3 个机型的飞行限制。涉及：saab_aj37、saab_ajs37、saab_ja37",
+  "schema_version": 1,
+  "source_commit": "d1bd9152c86a232aad6b5ed360757cccff8f5e63",
+  "files": {
+    "fm_data_db.csv": {
+      "url": "https://raw.githubusercontent.com/KaerMorh/WTSpeeder/main/FM/versions/fm-20261211-150444-d1bd9152-automatic/fm_data_db.csv",
+      "sha256": "018cc4ac58bbf291455d39cc04711bd02359badd84a9c9001f61d67a20bc05d9",
+      "size": 172562
+    },
+    "fm_names_db.csv": {
+      "url": "https://raw.githubusercontent.com/KaerMorh/WTSpeeder/main/FM/versions/fm-20261211-150444-d1bd9152-automatic/fm_names_db.csv",
+      "sha256": "1f692137f1d16653f0c8314d27f1fb60ad854b0e7665678e0c99054b1337fcec",
+      "size": 75404
+    }
+  }
+}
