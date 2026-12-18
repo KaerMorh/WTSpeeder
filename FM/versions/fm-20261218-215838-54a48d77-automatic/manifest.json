@@ -1,0 +1,20 @@
+{
+  "id": "fm-20261218-215838-54a48d77-automatic",
+  "published_at": "2026-12-18T21:58:38Z",
+  "kind": "automatic",
+  "notes": "更新 1 个机型的飞行限制。涉及：su_35s",
+  "schema_version": 1,
+  "source_commit": "54a48d77a52fca451b45a973c86d3944df53e996",
+  "files": {
+    "fm_data_db.csv": {
+      "url": "https://raw.githubusercontent.com/KaerMorh/WTSpeeder/main/FM/versions/fm-20261218-215838-54a48d77-automatic/fm_data_db.csv",
+      "sha256": "e7d98fbb7349f6d5f782433670c46a85abb95f5015154648e9371c3ded9080e1",
+      "size": 172565
+    },
+    "fm_names_db.csv": {
+      "url": "https://raw.githubusercontent.com/KaerMorh/WTSpeeder/main/FM/versions/fm-20261218-215838-54a48d77-automatic/fm_names_db.csv",
+      "sha256": "1f692137f1d16653f0c8314d27f1fb60ad854b0e7665678e0c99054b1337fcec",
+      "size": 75404
+    }
+  }
+}
