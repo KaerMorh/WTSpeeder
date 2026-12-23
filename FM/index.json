@@ -3,6 +3,26 @@
   "stable_id": "fm-20260918-054634-manual",
   "versions": [
     {
+      "id": "fm-20261223-225601-c135d6f7-automatic",
+      "published_at": "2026-12-23T22:56:01Z",
+      "kind": "automatic",
+      "notes": "新增 6 条名称映射。涉及：f_16c_block_50_britain_killstreak、f_16c_block_50_france_killstreak、f_16c_block_50_germany_killstreak、f_16c_block_50_italy_killstreak、f_16c_block_50_killstreak、f_16c_block_50_sweden_killstreak",
+      "schema_version": 1,
+      "source_commit": "c135d6f76ceb3439433a040c92b723aa2003fd52",
+      "files": {
+        "fm_data_db.csv": {
+          "url": "https://raw.githubusercontent.com/KaerMorh/WTSpeeder/main/FM/versions/fm-20261223-225601-c135d6f7-automatic/fm_data_db.csv",
+          "sha256": "e7d98fbb7349f6d5f782433670c46a85abb95f5015154648e9371c3ded9080e1",
+          "size": 172565
+        },
+        "fm_names_db.csv": {
+          "url": "https://raw.githubusercontent.com/KaerMorh/WTSpeeder/main/FM/versions/fm-20261223-225601-c135d6f7-automatic/fm_names_db.csv",
+          "sha256": "f030a6c990ce4221336dce9443f59e45c2b9494749af738f234c417014b35f69",
+          "size": 75740
+        }
+      }
+    },
+    {
       "id": "fm-20261218-215838-54a48d77-automatic",
       "published_at": "2026-12-18T21:58:38Z",
       "kind": "automatic",

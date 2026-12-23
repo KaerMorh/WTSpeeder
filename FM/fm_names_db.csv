@@ -478,7 +478,13 @@ f_16am_block_20_mlu_norway;f_16a_block_20_mlu;fighter;
 f_16bm_indonesia;f_16bm_indonesia;fighter;
 f_16c_block_40_barak_2;f_16c_block_40_barak_2;fighter;F-16C Block 40 Barak II
 f_16c_block_50;f_16c_block_50;fighter;F-16C Block 50 Fighting Falcon
+f_16c_block_50_britain_killstreak;f_16c_block_50;fighter;
+f_16c_block_50_france_killstreak;f_16c_block_50;fighter;
+f_16c_block_50_germany_killstreak;f_16c_block_50;fighter;
+f_16c_block_50_italy_killstreak;f_16c_block_50;fighter;
+f_16c_block_50_killstreak;f_16c_block_50;fighter;
 f_16c_block_50_missile_test;f_16c_block_50;fighter;F-16C Block 50 Fighting Falcon (Missile Test)
+f_16c_block_50_sweden_killstreak;f_16c_block_50;fighter;
 f_16c_block_52_aesa;f_16c_block_52_aesa;fighter;
 f_16d_block_40_barak_2;f_16d_block_40_barak_2;fighter;F-16D Block 40 Barak II
 f_16d_block_40_barak_2_killstreak;f_16d_block_40_barak_2;fighter;
